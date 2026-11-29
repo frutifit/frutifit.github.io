@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <base href="/frutifit/app/">
+  <base href="/app/">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Come mejor, entrena a tu ritmo y organiza tu día. Todo con FrutiFit">
@@ -28,6 +28,19 @@
 <body>
   <div id="carga"><img src="icons/Icon-192.png" alt=""><span>Cargando FrutiFit…</span></div>
   <script>
+    // Mudanza desde alexcabot-21.github.io: los datos llegan en el «#» de la
+    // dirección (no se envía a ningún servidor) y se guardan aquí, salvo que
+    // ya hubiera datos en esta dirección.
+    (function () {
+      var m = location.hash.match(/^#mudanza=(.+)$/);
+      if (!m) return;
+      try {
+        var datos = JSON.parse(decodeURIComponent(escape(atob(m[1]))));
+        var hay = Object.keys(localStorage).some(function (k) { return k.indexOf('flutter.') === 0; });
+        if (!hay) for (var k in datos) localStorage.setItem(k, datos[k]);
+      } catch (e) {}
+      history.replaceState(null, '', location.pathname + location.search);
+    })();
     window.addEventListener('flutter-first-frame', function () {
       var c = document.getElementById('carga'); if (c) c.remove();
       // Accesibilidad desde el principio: sin esto, VoiceOver y TalkBack solo
