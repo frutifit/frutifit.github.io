@@ -40613,7 +40613,7 @@ o=B.c.dS(A.cO(A.dR($.cj()),new A.ae(o,0,!1))/7)
 q=b!=null?"Me va: "+b+"\n\n\xbfQu\xe9 es lo que m\xe1s te gusta?\n\n\xbfQu\xe9 cambiar\xedas o echas de menos?\n\n":"\xbfQu\xe9 estabas haciendo?\n\n\xbfQu\xe9 ha pasado (o qu\xe9 esperabas)?\n\n"
 p=t.N
 s=2
-return A.o(A.uo(A.xr(null,null,"apps.aleexx@icloud.com",null,null,A.bT8(A.aH(["subject","FrutiFit 2.5.0 \xb7 comentario","body",q+"---\nVersi\xf3n 2.5.0 (97) \xb7 semana "+(o+1)+" del plan"],p,p)),null,"mailto",null),B.Br).h7(new A.bD2()),$async$auV)
+return A.o(A.uo(A.xr(null,null,"apps.aleexx@icloud.com",null,null,A.bT8(A.aH(["subject","FrutiFit 2.5.1 \xb7 comentario","body",q+"---\nVersi\xf3n 2.5.1 (98) \xb7 semana "+(o+1)+" del plan"],p,p)),null,"mailto",null),B.Br).h7(new A.bD2()),$async$auV)
 case 2:if(!d&&a.e!=null)a.ae(t.q).f.eu(B.bCg)
 return A.u(null,r)}})
 return A.v($async$auV,r)},
@@ -40625,7 +40625,7 @@ o=B.d.av("\u2606",5-b)
 n=c.length===0?"":c+"\n\n"
 m=t.N
 s=2
-return A.o(A.uo(A.xr(null,null,"apps.aleexx@icloud.com",null,null,A.bT8(A.aH(["subject","FrutiFit 2.5.0 \xb7 valoraci\xf3n "+q+"/5","body",p+o+" ("+q+" de 5)\n\n"+n+"---\nVersi\xf3n 2.5.0 (97)"],m,m)),null,"mailto",null),B.Br).h7(new A.bD6()),$async$bD5)
+return A.o(A.uo(A.xr(null,null,"apps.aleexx@icloud.com",null,null,A.bT8(A.aH(["subject","FrutiFit 2.5.1 \xb7 valoraci\xf3n "+q+"/5","body",p+o+" ("+q+" de 5)\n\n"+n+"---\nVersi\xf3n 2.5.1 (98)"],m,m)),null,"mailto",null),B.Br).h7(new A.bD6()),$async$bD5)
 case 2:if(!e&&a.e!=null)a.ae(t.q).f.eu(B.bCd)
 return A.u(null,r)}})
 return A.v($async$bD5,r)},
@@ -41913,7 +41913,7 @@ s=b==null?a:b
 if(q.cu)q="plus"
 else q=q.cT?"probador":"gratis"
 r=t.N
-A.auF(p.alP(A.aH(["p","/app/"+a,"t",s,"e","true","r","web \xb7 "+q+" \xb7 2.5.0","rnd",B.e.pw($.bWC().qP(1073741824),36)],r,t.z)),A.A(r,r)).h7(new A.aZX())},
+A.auF(p.alP(A.aH(["p","/app/"+a,"t",s,"e","true","r","web \xb7 "+q+" \xb7 2.5.1","rnd",B.e.pw($.bWC().qP(1073741824),36)],r,t.z)),A.A(r,r)).h7(new A.aZX())},
 aZX:function aZX(){},
 c7j(a){return A.c7i(a)},
 c7i(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=A.aN(a.h(0,"id")),e=A.aN(a.h(0,"n")),d=B.b.iM(B.aG1,new A.b2v(a),new A.b2w()),c=A.cs(a.h(0,"d")),b=A.aM(a.h(0,"desc"))
@@ -145864,7 +145864,7 @@ p.push(new A.bH("Borrar todo lo apuntado",B.l6,a0.gaRm(),B.u,!0,a))
 p.push(B.K)
 p.push(B.bMm)
 p.push(B.v)
-p.push(A.du(A.d("FrutiFit 2.5.0 (97) \xb7 todo se guarda en este navegador\nC\xe1lculos orientativos: no sustituyen a un profesional.",a,a,a,A.G(a,a,$.f?B.l:B.k,a,a,a,a,a,a,a,a,12,a,a,a,a,a,!0,a,a,a,a,a,a,a,a),B.aw,a,a),a,a))
+p.push(A.du(A.d("FrutiFit 2.5.1 (98) \xb7 todo se guarda en este navegador\nC\xe1lculos orientativos: no sustituyen a un profesional.",a,a,a,A.G(a,a,$.f?B.l:B.k,a,a,a,a,a,a,a,a,12,a,a,a,a,a,!0,a,a,a,a,a,a,a,a),B.aw,a,a),a,a))
 p.push(A.du(A.bP(B.bMy,a,a,new A.brg(),a,a),a,a))
 return A.dj(a2,a,A.cA(p,a,B.cF,a,!1),a,a)},
 $S:44}
@@ -146969,7 +146969,7 @@ s=s.gBb()===1?"d\xeda":"d\xedas"
 p.push(new A.eI("Racha de "+n+" "+s,B.u,B.hc,o))}n=A.an(A.T(A.a([m,B.bS,r,B.v,A.cp(B.ah,p,B.au,6,8)],q),B.q,B.f,B.i,0,B.n),1)
 m=$.f
 s=A.c9(o,o,o,A.at(B.amg,m?B.l:B.k,o,o),o,o,new A.be0(a),o,o,o,"Ajustes",o)
-return A.Z(A.a([n,A.T(A.a([s,A.d("v2.5.0",o,o,o,A.G(o,o,m?B.l:B.k,o,o,o,o,o,o,o,o,11,o,o,B.ci,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],q),B.m,B.f,B.ai,0,B.n)],q),B.q,B.f,B.i,0,o,o)}}
+return A.Z(A.a([n,A.T(A.a([s,A.d("v2.5.1",o,o,o,A.G(o,o,m?B.l:B.k,o,o,o,o,o,o,o,o,11,o,o,B.ci,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],q),B.m,B.f,B.ai,0,B.n)],q),B.q,B.f,B.i,0,o,o)}}
 A.be_.prototype={
 $0(){return A.cgm(this.a)},
 $S:0}
@@ -172312,7 +172312,7 @@ B.a2x=new A.t9(!1)
 B.a2y=new A.t9(!0)
 B.bb9=new A.X(B.bd7,[B.zM,B.zP,B.zN,B.n6,B.n7,B.zO,B.kY,B.kZ,B.kZ,B.kY,B.l1,B.l2,B.pX,B.pY,B.nf,B.ng,B.q0,B.q1,B.ju,B.jv,B.I0,B.I1,B.HX,B.HY,B.ju,B.jv,B.l_,B.l0,B.HK,B.HL,B.AF,B.AG,B.FX,B.a2x,B.a2y,B.DB,B.xz,B.q2,B.q3,B.FK,B.za,B.FR],A.ai("X<e,ca>"))
 B.bcl={"User-Agent":0}
-B.x2=new A.X(B.bcl,["MiDia/2.5.0 (app de salud)"],t.w)
+B.x2=new A.X(B.bcl,["MiDia/2.5.1 (app de salud)"],t.w)
 B.bcD={BU:0,DD:1,FX:2,TP:3,YD:4,ZR:5}
 B.hn=new A.X(B.bcD,["MM","DE","FR","TL","YE","CD"],t.w)
 B.bek=new A.W(458752)
