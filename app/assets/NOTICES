@@ -1871,6 +1871,10 @@ cross_file
 google_sign_in_android
 google_sign_in_ios
 google_sign_in_web
+in_app_purchase
+in_app_purchase_android
+in_app_purchase_platform_interface
+in_app_purchase_storekit
 path_provider
 path_provider_android
 path_provider_foundation
