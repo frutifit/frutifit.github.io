@@ -30,6 +30,10 @@
   <script>
     window.addEventListener('flutter-first-frame', function () {
       var c = document.getElementById('carga'); if (c) c.remove();
+      // Accesibilidad desde el principio: sin esto, VoiceOver y TalkBack solo
+      // ven un botón oculto en inglés («Enable accessibility»).
+      var a = document.querySelector('flt-semantics-placeholder');
+      if (a) a.click();
     });
   </script>
   <script src="flutter_bootstrap.js" async></script>
