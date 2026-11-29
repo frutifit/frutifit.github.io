@@ -41131,7 +41131,7 @@ p=A.cQ("EEEE","es").cU(A.as(b.gU(),b.gR(),b.gS()+r,0,0,0,0))
 o=k.a+="\n"+p[0].toUpperCase()+B.d.cL(p,1)+"\n"
 for(n=q.length,m=0;m<n;++m){l=q[m]
 o+="\xb7 "+l.a+": "+l.b+"\n"
-k.a=o}}s="\nPara ponerlo en tu FrutiFit, abre este enlace (o c\xf3pialo y p\xe9galo en Men\xfa \u203a Compartir):\n"+("https://alexcabot-21.github.io/mi-dia-web/app/?menu="+A.c3g(a))
+k.a=o}}s="\nPara ponerlo en tu FrutiFit, abre este enlace (o c\xf3pialo y p\xe9galo en Men\xfa \u203a Compartir):\n"+("https://alexcabot-21.github.io/frutifit/app/?menu="+A.c3g(a))
 s=k.a+=s
 return s.charCodeAt(0)==0?s:s},
 pS:function pS(a,b,c,d,e){var _=this
