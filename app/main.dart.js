@@ -41054,7 +41054,7 @@ o=B.d.dO(A.cQ(A.dY($.ck()),new A.ad(o,0,!1))/7)
 q=b!=null?"Me va: "+b+"\n\n\xbfQu\xe9 es lo que m\xe1s te gusta?\n\n\xbfQu\xe9 cambiar\xedas o echas de menos?\n\n":"\xbfQu\xe9 estabas haciendo?\n\n\xbfQu\xe9 ha pasado (o qu\xe9 esperabas)?\n\n"
 p=t.N
 s=2
-return A.m(A.qP(A.p3(null,null,"apps.aleexx@icloud.com",null,null,A.bXP(A.at(["subject","FrutiFit 2.8.1 \xb7 comentario","body",q+"---\nVersi\xf3n 2.8.1 (106) \xb7 semana "+(o+1)+" del plan"],p,p)),null,"mailto",null),B.qY).fN(new A.bHo()),$async$awv)
+return A.m(A.qP(A.p3(null,null,"apps.aleexx@icloud.com",null,null,A.bXP(A.at(["subject","FrutiFit 2.8.2 \xb7 comentario","body",q+"---\nVersi\xf3n 2.8.2 (107) \xb7 semana "+(o+1)+" del plan"],p,p)),null,"mailto",null),B.qY).fN(new A.bHo()),$async$awv)
 case 2:if(!d&&a.e!=null)a.ad(t.q).f.eu(B.bEN)
 return A.p(null,r)}})
 return A.q($async$awv,r)},
@@ -41066,7 +41066,7 @@ o=B.c.av("\u2606",5-b)
 n=c.length===0?"":c+"\n\n"
 m=t.N
 s=2
-return A.m(A.qP(A.p3(null,null,"apps.aleexx@icloud.com",null,null,A.bXP(A.at(["subject","FrutiFit 2.8.1 \xb7 valoraci\xf3n "+q+"/5","body",p+o+" ("+q+" de 5)\n\n"+n+"---\nVersi\xf3n 2.8.1 (106)"],m,m)),null,"mailto",null),B.qY).fN(new A.bHs()),$async$bHr)
+return A.m(A.qP(A.p3(null,null,"apps.aleexx@icloud.com",null,null,A.bXP(A.at(["subject","FrutiFit 2.8.2 \xb7 valoraci\xf3n "+q+"/5","body",p+o+" ("+q+" de 5)\n\n"+n+"---\nVersi\xf3n 2.8.2 (107)"],m,m)),null,"mailto",null),B.qY).fN(new A.bHs()),$async$bHr)
 case 2:if(!e&&a.e!=null)a.ad(t.q).f.eu(B.bEK)
 return A.p(null,r)}})
 return A.q($async$bHr,r)},
@@ -42442,7 +42442,7 @@ s=b==null?a:b
 if(q.cv)q="plus"
 else q=q.cV?"probador":"gratis"
 r=t.N
-A.awg(p.x8(A.at(["p","/app/"+a,"t",s,"e","true","r","web \xb7 "+q+" \xb7 2.8.1","rnd",B.e.pJ($.c0p().pv(1073741824),36)],r,t.z)),A.y(r,r)).fN(new A.b24())},
+A.awg(p.x8(A.at(["p","/app/"+a,"t",s,"e","true","r","web \xb7 "+q+" \xb7 2.8.2","rnd",B.e.pJ($.c0p().pv(1073741824),36)],r,t.z)),A.y(r,r)).fN(new A.b24())},
 b24:function b24(){},
 ccn(a){return A.ccm(a)},
 ccm(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=A.aK(a.h(0,"id")),e=A.aK(a.h(0,"n")),d=B.b.i7(B.aHl,new A.b5U(a),new A.b5V()),c=A.cu(a.h(0,"d")),b=A.aJ(a.h(0,"desc"))
@@ -148419,7 +148419,7 @@ p.push(new A.bK("Borrar todo lo apuntado",B.li,a0.gaUh(),B.u,!0,a))
 p.push(B.K)
 p.push(B.bP2)
 p.push(B.v)
-p.push(A.dy(A.e("FrutiFit 2.8.1 (106) \xb7 todo se guarda en este navegador\nC\xe1lculos orientativos: no sustituyen a un profesional.",a,a,a,A.G(a,a,$.f?B.l:B.k,a,a,a,a,a,a,a,a,12,a,a,a,a,a,!0,a,a,a,a,a,a,a,a),B.at,a,a),a,a))
+p.push(A.dy(A.e("FrutiFit 2.8.2 (107) \xb7 todo se guarda en este navegador\nC\xe1lculos orientativos: no sustituyen a un profesional.",a,a,a,A.G(a,a,$.f?B.l:B.k,a,a,a,a,a,a,a,a,12,a,a,a,a,a,!0,a,a,a,a,a,a,a,a),B.at,a,a),a,a))
 p.push(A.dy(A.bM(B.bPf,a,a,new A.bvq(),a,a),a,a))
 return A.dh(a2,a,A.cy(p,a,B.cI,a,!1),a,a)},
 $S:39}
@@ -149634,7 +149634,7 @@ s=s.gBQ()===1?"d\xeda":"d\xedas"
 p.push(new A.eO("Racha de "+n+" "+s,B.u,B.hg,o))}n=A.aq(A.T(A.a([m,B.bS,r,B.v,A.cr(B.aj,p,B.av,6,8)],q),B.q,B.f,B.i,0,B.n),1)
 m=$.f
 s=A.c3(o,o,o,A.au(B.anv,m?B.l:B.k,o,o),o,o,new A.bhP(a),o,o,o,"Ajustes",o)
-return A.a1(A.a([n,A.T(A.a([s,A.e("v2.8.1",o,o,o,A.G(o,o,m?B.l:B.k,o,o,o,o,o,o,o,o,11,o,o,B.cj,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],q),B.m,B.f,B.ah,0,B.n)],q),B.q,B.f,B.i,0,o,o)}}
+return A.a1(A.a([n,A.T(A.a([s,A.e("v2.8.2",o,o,o,A.G(o,o,m?B.l:B.k,o,o,o,o,o,o,o,o,11,o,o,B.cj,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],q),B.m,B.f,B.ah,0,B.n)],q),B.q,B.f,B.i,0,o,o)}}
 A.bhO.prototype={
 $0(){return A.clz(this.a)},
 $S:0}
@@ -152577,7 +152577,7 @@ o=A.e("Antes de empezar",i,i,i,A.G(i,i,i,i,i,i,i,i,i,i,i,16,i,i,B.a4,i,i,!0,i,i,
 n=A.bD(i,6,i)
 m=A.e("Las calor\xedas, las raciones y los entrenos de FrutiFit son orientativos. No sustituyen el consejo de un m\xe9dico, nutricionista o entrenador. Si tienes alguna enfermedad, est\xe1s embarazada, das el pecho o has tenido problemas con la comida, consulta a un profesional antes de cambiar tu dieta o tu ejercicio.",i,i,i,A.G(i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,1.35,!0,i,i,i,i,i,i,i,i),i,i,i)
 l=A.bD(i,6,i)
-o=A.T(A.a([o,n,m,l,A.e("Tus datos se guardan solo en este navegador. A\xf1ade FrutiFit a la pantalla de inicio y haz copias en Ajustes de vez en cuando. La app solo cuenta, de forma an\xf3nima, qu\xe9 pantallas se usan (se apaga en Ajustes).",i,i,i,A.G(i,i,$.f?B.l:B.k,i,i,i,i,i,i,i,i,i,i,i,i,i,1.35,!0,i,i,i,i,i,i,i,i),i,i,i)],r),B.q,B.f,B.i,0,B.n)
+o=A.T(A.a([o,n,m,l,A.e("Tus datos se guardan en este navegador y en una copia en tu cuenta, para recuperarlos en otro dispositivo. A\xf1ade FrutiFit a la pantalla de inicio. La app cuenta, de forma an\xf3nima, qu\xe9 pantallas se usan (se apaga en Ajustes).",i,i,i,A.G(i,i,$.f?B.l:B.k,i,i,i,i,i,i,i,i,i,i,i,i,i,1.35,!0,i,i,i,i,i,i,i,i),i,i,i)],r),B.q,B.f,B.i,0,B.n)
 n=j.d
 m=$.f
 l=$.D.b
@@ -176954,7 +176954,7 @@ B.a3n=new A.tH(!1)
 B.a3o=new A.tH(!0)
 B.bcH=new A.a0(B.beJ,[B.Ai,B.Al,B.Aj,B.nn,B.no,B.Ak,B.l8,B.l9,B.l9,B.l8,B.lc,B.ld,B.ql,B.qm,B.ny,B.nz,B.qp,B.qq,B.jC,B.jD,B.IG,B.IH,B.IC,B.ID,B.jC,B.jD,B.la,B.lb,B.Ip,B.Iq,B.Ba,B.Bb,B.Gy,B.a3n,B.a3o,B.E5,B.y0,B.qr,B.qs,B.Gk,B.zG,B.Gr],A.ak("a0<d,cd>"))
 B.bdV={"User-Agent":0}
-B.xt=new A.a0(B.bdV,["MiDia/2.8.1 (app de salud)"],t.w)
+B.xt=new A.a0(B.bdV,["MiDia/2.8.2 (app de salud)"],t.w)
 B.bed={BU:0,DD:1,FX:2,TP:3,YD:4,ZR:5}
 B.hr=new A.a0(B.bed,["MM","DE","FR","TL","YE","CD"],t.w)
 B.bfZ=new A.X(458752)
